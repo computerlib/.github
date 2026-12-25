@@ -1,4 +1,4 @@
-# Organization共通のGitHub既定ファイル
+# GitHubのPRのひな形
 
 `computerlib` orgの既定ファイルを置くリポ。ここに置いたファイルは、orgのどのリポからも「自前を持っていなければ」既定として使われる（[GitHub公式](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file)）。コードは持たない。
 
